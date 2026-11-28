@@ -1,0 +1,8 @@
+CREATE TABLE libro
+(
+    id INT AUTO_INCREMENT PRIMARY KEY ,
+    titulo VARCHAR(150) NOT NULL,
+    autor VARCHAR(100) NOT NULL ,
+    anio INT,
+    prestado BOOLEAN DEFAULT FALSE
+);
